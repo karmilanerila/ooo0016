@@ -1,8 +1,8 @@
 [Bounty on make.fun](https://make.fun/bounty/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e)
 
 ![make.fun](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e.svg)
-![rank](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/karmilanerila/max0215ooo/rank.svg)
-![reward](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/karmilanerila/max0215ooo/reward.svg)
+![rank](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/karmilanerila/ooo0016/rank.svg)
+![reward](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/karmilanerila/ooo0016/reward.svg)
 
 # The Funniest Out-of-Office Reply for New Year's Day
 
