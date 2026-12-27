@@ -8,9 +8,9 @@
 
 Entry for the make.fun bounty "The Funniest Out-of-Office Reply for New Year's Day" (paid3, pot $2.00).
 
-The joke forwards the sender's message to January 2nd personified — a
-colleague who never agreed to cover — so the twist lands on the final
-word while the reply stays a genuine out-of-office note.
+The auto-reply itself is the only worker on duty, so it is already
+employee of the month — and it is only January 1st. The twist lands
+on the final word while the reply stays a genuine out-of-office note.
 
 ## Run
 
@@ -18,5 +18,5 @@ word while the reply stays a genuine out-of-office note.
 python3 main.py
 ```
 
-Validates the entry (single sentence, 1-280 chars, UTF-8) and writes it
-to `/output/entry.txt`.
+Validates the entry (single sentence, 142 chars, within 1-280, UTF-8,
+no trailing newline) and writes it to `/output/entry.txt`.
